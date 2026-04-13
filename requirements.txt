@@ -1,0 +1,8 @@
+tensorflow
+keras
+matplotlib
+numpy
+jupyter
+matplotlib
+numpy
+pandas
